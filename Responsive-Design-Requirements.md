@@ -1,9 +1,9 @@
-Requirement Set Name: Responsive Design Requirements
+**Requirement Set Name:** Responsive Design Requirements
 
-Description:
+**Description:**
 
 Type description here.
 
-Requirements
+**Requirements**
 
 List of requirement statements.
