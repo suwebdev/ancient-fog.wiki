@@ -1,1 +1,1 @@
-I'm gonna write about navigation and user profiles in here
+I'm gonna write about navigation and user profiles in here.
