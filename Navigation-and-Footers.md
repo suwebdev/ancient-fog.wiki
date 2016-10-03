@@ -8,9 +8,7 @@ The PoetsBar is committed to providing a website that is accessible to the wides
 
  
 1. Navigation and Footers conform to WC3 Accessibility Guidelines.  
-    i.   
-    ii.   
-    iii. 
+ 
 2. Navigation and Footers are used to influence ranking and SEO.  
     i.  Each page should focus on one topic or key-phrase.
     ii.  Navigation labels will be descriptive and use key words.
@@ -25,14 +23,18 @@ The PoetsBar is committed to providing a website that is accessible to the wides
 5. Special attention will be payed to which items are the first and the last navigation items.  
 
 6. Navigation needs to be studied and modified.  
-    i.  Use Anylitics: “navigation summary” or “in-page” view in the Behavior report.
-    ii.  After anylizing visitor activity, navigation may need to be modified.
+    i.  Use Analytics: “navigation summary” or “in-page” view in the Behavior report.
+    ii.  After analyzing visitor activity, navigation may need to be modified.
 
 7. Navigation for mobile devices.  
-    i.  add the word menu to the hamberger icon.
+    i.  add the word menu to the hamburger icon.
     ii.  Phone numbers turn into buttons that dial the number when tapped.
 
 8. Footer content to be determined. possibilities include:  
     i.  Privacy policy, Terms of use.
     ii.  Link to contact info form.
     iii.  Number for Don't Drink and Drive Taxi! (Tap to Dial).
+    iv. Company contact info.  
+    v. Social media icons.  
+    vi. Log in.  
+    vii. Site search tool.  
