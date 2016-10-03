@@ -4,3 +4,5 @@ Testing bullets
 
   *test bullet one
   *test bullet two
+
+`code`
