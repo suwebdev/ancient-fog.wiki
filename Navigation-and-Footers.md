@@ -7,11 +7,11 @@ The PoetsBar is committed to providing a website that is accessible to the wides
 **Requirements**
 
  
-2. Navigation and Footers conform to WC3 Assesibility Guidelines.  
+1. Navigation and Footers conform to WC3 Accessibility Guidelines.  
     i.   
     ii.   
     iii. 
 2. Navigation and Footers are used to influence ranking and SEO.  
-    i.   
-    ii.   
-    iii.
+    i.  Each page should focus on one topic or key-phrase.
+    ii.  Navigation labels will be descriptive and use key words.
+    iii.  Drop downs should be avoided if possible.
