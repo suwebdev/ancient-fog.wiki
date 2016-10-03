@@ -1,8 +1,9 @@
 This is a test for this page.
 
-Testing bullets
+<ul>Testing bullets
 
-  *test bullet one
+  <li>*test bullet one</li>
   *test bullet two
 
+</ul>
 `code`
