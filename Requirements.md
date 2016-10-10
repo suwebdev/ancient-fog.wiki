@@ -21,7 +21,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
-* [[[User Story Spreadsheet](https://suwebdev.slack.com/files/branchaw/F2M85EJ94/ouruserstories_v4.xlsx)]]
+* [User Story Spreadsheet](https://suwebdev.slack.com/files/branchaw/F2M85EJ94/ouruserstories_v4.xlsx)
 * [[Drink Schema User Story |Drink-Schema-User-Story ]]
 * [[Poem Schema User Story |Poem-Schema-User-Story ]]
 * [[Rating Algorithm User Story |Rating-Algorithm-User-Story ]]
