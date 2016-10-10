@@ -27,5 +27,5 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Rating Algorithm User Story |Rating-Algorithm-User-Story ]]
 * [[Social Media User Story |Social-Media-User-Story ]]
 * [[Responsive Design User Story | Responsive-User-Story ]]
-* [[Keyboard Accessible User Story | ]]
+* [[Keyboard Accessible User Story | Keyboard-Accessible-User-Story ]]
 * [[Text Accessible User Story | ]]
