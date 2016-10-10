@@ -7,7 +7,7 @@ The purpose of this project is to create an engaging online archive of poetry an
 
 ## Quick Links to Production Documents
 
-* [[PDG Poetry Product Workflow | pdg-poetry-product-workflow]]
+* [[PoetsBar Product Workflow | PoetsBar-Product-Workflow]]
 * [[Requirements | requirements]]
 
 Please explore all of the pages in this Wiki to review all of the information available about this project.
