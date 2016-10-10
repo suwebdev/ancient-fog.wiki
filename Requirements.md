@@ -22,3 +22,7 @@ Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
 * [[User Story Spreadhseet | ]]
+* [[Drink Schema User Story |Drink-Schema-User-Story ]]
+* [[Poem Schema User Story |Poem-Schema-User-Story ]]
+* [[Rating Algorithm Schema User Story |Rating-Algorithm-User-Story ]]
+* [[Social Media User Story |Social-Media-User-Story ]]
