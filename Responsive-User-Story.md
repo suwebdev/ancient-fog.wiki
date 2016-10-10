@@ -1,8 +1,9 @@
-As a site user,	I want to use the site to on a variety of devices so I can, have access on the go.
+**Story:** As a site user, I want to use the site to on a variety of devices so I can, have access on the go.
 
-Estimated Size: Small
+**Estimated Size:** Small
 
-Acceptance Criteria:
+**Acceptance Criteria:**
+
 * Site layout adapts to accommodate breakpoint widths: 480, 600, 840, 960, 1280, 1440, and 1600 dp.
 * The design is based on a 12-column grid layout.
 * Content is logically ordered in grid for display on mobile devices.
