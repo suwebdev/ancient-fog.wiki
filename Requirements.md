@@ -8,7 +8,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 **Project Statement:** The purpose of this project is to create an engaging online archive of poetry and images that can be easily enjoyed by our users and easily expanded as we publish new content.
 
-**Stakeholders:** PDG Poetry Management.
+**Stakeholders:** PoetsBar Management.
 
 **Requirements Documents:**
 
