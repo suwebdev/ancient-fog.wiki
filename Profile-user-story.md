@@ -6,8 +6,8 @@
 <h3>Requirements</h3>
 
 <ul>
-Login and validation
-User profile and account capabilities
-Rating system
-Basic social networking functionality
+<li>Login and validation</li>
+<li>User profile and account capabilities</li>
+<li>Rating system</li>
+<li>Basic social networking functionality</li>
 </ul>
