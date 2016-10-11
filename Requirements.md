@@ -28,4 +28,5 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Social Media User Story |Social-Media-User-Story ]]
 * [[Responsive Design User Story | Responsive-User-Story ]]
 * [[Keyboard Accessible User Story | Keyboard-Accessible-User-Story ]]
+* [[Screen Reader Accessible User Story | Screen-Reader-Accessible-User-Story ]]
 * [[Text Accessible User Story | Text-Accessible-User-Story ]]
