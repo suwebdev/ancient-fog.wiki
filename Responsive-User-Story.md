@@ -1,6 +1,6 @@
 **Story:** As a site user, I want to use the site to on a variety of devices so I can, have access on the go.
 
-**Estimated Size:** Small
+**Estimated Size:** XL
 
 **Acceptance Criteria:**
 
