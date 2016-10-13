@@ -20,6 +20,8 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
+Size Estimation XXL:
+* [[User Story Navigation |User-Story-Navigation ]]
 Size Estimation: XL
 * [[View Public Website | user-story:-view-public-website]]
 * [[Responsive Design User Story | Responsive-User-Story ]]
@@ -28,7 +30,7 @@ Size Estimation: XL
 * [[Text Accessible User Story | Text-Accessible-User-Story ]]
 * [[User Story Poet Guest |User-Story-Poet-Guest ]]
 * [[User Story Poem & Drink Parings |User-Story-Poem-&-Drink-Parings ]]
-* [[User Story Navigation |User-Story-Navigation ]]
+
 * [[User Story Marketing Admin |User-Story-Marketing-Admin ]]
 * [[Drink Schema User Story |Drink-Schema-User-Story ]]
 * [[Poem Schema User Story |Poem-Schema-User-Story ]]
