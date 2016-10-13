@@ -20,9 +20,12 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
+Size Estimation: XL
 * [[View Public Website | user-story:-view-public-website]]
-* [User Story Spreadsheet](https://suwebdev.slack.com/files/branchaw/F2M85EJ94/ouruserstories_v4.xlsx)
-
+* [[Responsive Design User Story | Responsive-User-Story ]]
+* [[Keyboard Accessible User Story | Keyboard-Accessible-User-Story ]]
+* [[Screen Reader Accessible User Story | Screen-Reader-Accessible-User-Story ]]
+* [[Text Accessible User Story | Text-Accessible-User-Story ]]
 * [[User Story Poet Guest |User-Story-Poet-Guest ]]
 * [[User Story Poem & Drink Parings |User-Story-Poem-&-Drink-Parings ]]
 * [[User Story Navigation |User-Story-Navigation ]]
@@ -31,8 +34,12 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Poem Schema User Story |Poem-Schema-User-Story ]]
 * [[Rating Algorithm User Story |Rating-Algorithm-User-Story ]]
 * [[Social Media User Story |Social-Media-User-Story ]]
-* [[Responsive Design User Story | Responsive-User-Story ]]
-* [[Keyboard Accessible User Story | Keyboard-Accessible-User-Story ]]
-* [[Screen Reader Accessible User Story | Screen-Reader-Accessible-User-Story ]]
-* [[Text Accessible User Story | Text-Accessible-User-Story ]]
 * [[Profile User Story |Profile-user-story ]]
+
+Size Estimation: L
+
+Size Estimation: M
+
+Size Estimation: S
+
+Size Estimation: XS
