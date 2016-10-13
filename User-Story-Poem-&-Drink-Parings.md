@@ -1,4 +1,4 @@
-Story: As a Site user, I want to to find poem & drink parings, so that drink with flair.
+Story: As a Site user, I want to to find poem & drink parings, so that I can drink with flair.
 
 Estimated Size: XL
 
