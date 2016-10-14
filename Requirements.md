@@ -24,10 +24,10 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Profile User Story |Profile-user-story ]]
 
 Size Estimation XXL:
+* [[View Public Website | user-story:-view-public-website]]
 * [[User Story Navigation |User-Story-Navigation ]]
 
 Size Estimation: XL
-* [[View Public Website | user-story:-view-public-website]]
 * [[Responsive Design User Story | Responsive-User-Story ]]
 * [[Keyboard Accessible User Story | Keyboard-Accessible-User-Story ]]
 * [[Screen Reader Accessible User Story | Screen-Reader-Accessible-User-Story ]]
