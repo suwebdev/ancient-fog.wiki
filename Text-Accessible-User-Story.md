@@ -1,6 +1,6 @@
 **Story:** As a site user, I want to resize text in the browser window so I can, adjust the size to a comfortable reading size for me.
 
-**Estimated Size:** XL
+**Estimated Size:** XXL
 
 **Acceptance Criteria:**
 
