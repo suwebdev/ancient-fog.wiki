@@ -1,6 +1,6 @@
 Story: As a site user, I want to use a screen reader, so I can enjoy the content. 
 
-Estimated Size: XL
+Estimated Size: XXL
 
 Acceptance Criteria:
 * Page titles are coded as title in the head of each webpage.
