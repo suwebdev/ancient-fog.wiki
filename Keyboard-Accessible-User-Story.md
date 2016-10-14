@@ -1,6 +1,6 @@
 **Story:** As a site user, I want to access the site using my keyboard so I can, use the site without a mouse.
 
-**Estimated Size:** XL
+**Estimated Size:** XXL
 
 **Acceptance Criteria:**
 
