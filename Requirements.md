@@ -23,6 +23,7 @@ Please use the User Story Template to submit user stories and link them here.
 
 Size Estimation XXL:
 * [[User Story Navigation |User-Story-Navigation ]]
+
 Size Estimation: XL
 * [[View Public Website | user-story:-view-public-website]]
 * [[Responsive Design User Story | Responsive-User-Story ]]
