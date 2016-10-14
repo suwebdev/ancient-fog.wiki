@@ -26,12 +26,12 @@ Please use the User Story Template to submit user stories and link them here.
 Size Estimation XXL:
 * [[View Public Website | user-story:-view-public-website]]
 * [[User Story Navigation |User-Story-Navigation ]]
-
-Size Estimation: XL
 * [[Responsive Design User Story | Responsive-User-Story ]]
 * [[Keyboard Accessible User Story | Keyboard-Accessible-User-Story ]]
 * [[Screen Reader Accessible User Story | Screen-Reader-Accessible-User-Story ]]
 * [[Text Accessible User Story | Text-Accessible-User-Story ]]
+
+Size Estimation: XL
 * [[User Story Poet Guest |User-Story-Poet-Guest ]]
 * [[User Story Poem & Drink Parings |User-Story-Poem-&-Drink-Parings ]]
 
