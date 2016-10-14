@@ -17,6 +17,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 * [[API Integration | api-integration-requirements]]
 * [[Responsive Design Requirements | responsive-design-requirements]]
 * [[Search Requirements | search-requirements]]
+
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
