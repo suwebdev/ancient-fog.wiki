@@ -21,8 +21,6 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
-* [[Profile User Story |Profile-user-story ]]
-
 Size Estimation XXL:
 * [[View Public Website | user-story:-view-public-website]]
 * [[User Story Navigation |User-Story-Navigation ]]
