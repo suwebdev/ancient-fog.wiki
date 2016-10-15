@@ -32,6 +32,7 @@ Size Estimation XXL:
 Size Estimation: XL
 * [[User Story Poet Guest |User-Story-Poet-Guest ]]
 * [[User Story Poem & Drink Parings |User-Story-Poem-&-Drink-Parings ]]
+* [[Profile User Story |Profile-user-story ]]
 
 Size Estimation: L
 * [[Drink Schema User Story |Drink-Schema-User-Story ]]
