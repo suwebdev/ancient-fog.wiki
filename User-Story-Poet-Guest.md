@@ -1,6 +1,6 @@
 Story: As a Poet, to find general ideas on how to pair prose and drinks, so that I can figure out what kind of parings to suggest for my poems.
 
-Estimated Size: XL
+Estimated Size: S
 
 Acceptance Criteria:
 * When I log in, I will need to see pairings of drinks and poems.
