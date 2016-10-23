@@ -32,17 +32,21 @@ Size Estimation XXL:
 Size Estimation: XL
 * [[User Story Poet Guest |User-Story-Poet-Guest ]]
 * [[User Story Poem & Drink Parings |User-Story-Poem-&-Drink-Parings ]]
-* [[Profile User Story |Profile-user-story ]]
+* [[Profile User Story |User-Story:--Profile ]]
+* [[Developer User Story |User-Story:-Developer ]]
 
 Size Estimation: L
 * [[Drink Schema User Story |Drink-Schema-User-Story ]]
 * [[Poem Schema User Story |Poem-Schema-User-Story ]]
 * [[Rating Algorithm User Story |Rating-Algorithm-User-Story ]]
+* [[Drink Recipe User Story |User-Story:-Drink-Recipe ]]
 
 Size Estimation: M
+* [[Literary Interest User Story |User-Story:-Literary-Interest ]]
 
 Size Estimation: S
 * [[User Story Marketing Admin |User-Story-Marketing-Admin ]]
 * [[Social Media User Story |Social-Media-User-Story ]]
+* [[Poet Guest User Story |User-Story-Poet-Guest ]]
 
 Size Estimation: XS
